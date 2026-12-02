@@ -11,3 +11,4 @@ self.addEventListener("message", (event) => {
 self.addEventListener("fetch", (event) => {
   event.respondWith(fetch(event.request));
 });
+// Esto es una prueba
